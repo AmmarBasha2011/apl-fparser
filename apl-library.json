@@ -3,7 +3,7 @@
  "package": "fparser",
  "version": "1.0.0",
  "title": "مكتبة fparser للغة APL",
- "description": "مكتبة fparser للغة APL. كلمات عربية للغة APL تلف حزمة fparser.",
+ "description": "تحليل شيفرة Fortran في بايثون بأسماء عربية: القراءة والتنقّل في الشجرة.",
  "entry": "fparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
